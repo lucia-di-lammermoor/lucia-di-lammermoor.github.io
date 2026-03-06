@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs Dashboard</title>
+<style>
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#e5e7eb;margin:0;padding:24px}
+.wrap{max-width:1100px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0 24px}
+.card{background:#131a2e;border:1px solid #243150;border-radius:12px;padding:14px}
+.k{font-size:12px;color:#9ca3af;text-transform:uppercase;letter-spacing:.06em}
+.v{font-size:28px;font-weight:700;margin-top:6px}
+.table{width:100%;border-collapse:collapse;background:#131a2e;border-radius:12px;overflow:hidden}
+th,td{padding:10px;border-bottom:1px solid #243150;text-align:left;font-size:14px;vertical-align:top}
+th{background:#0f1528;color:#cbd5e1;position:sticky;top:0}
+a{color:#93c5fd;text-decoration:none}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.yes{background:#14532d;color:#86efac}.verify{background:#78350f;color:#fcd34d}.no{background:#7f1d1d;color:#fca5a5}
+.small{color:#9ca3af;font-size:12px}
+</style></head>
+<body><div class="wrap">
+<h1>Job Search Dashboard</h1>
+<p class="small">Generated 2026-03-06 10:29 • Data files: phd-jobs-found.csv + phd-job-search-sweeps.csv</p>
+<div class="grid">
+<div class="card"><div class="k">Jobs in tracker</div><div class="v">7</div></div>
+<div class="card"><div class="k">Unique companies</div><div class="v">4</div></div>
+<div class="card"><div class="k">Posted within 48h (confirmed)</div><div class="v">1</div></div>
+<div class="card"><div class="k">Needs date verification</div><div class="v">6</div></div>
+<div class="card"><div class="k">Net-new roles from sweeps</div><div class="v">0</div></div>
+</div>
+<div class="card"><div class="k">Source breakdown</div><ul><li>Google Careers: 1</li><li>Meta Careers: 1</li><li>NVIDIA Careers: 4</li><li>Stripe Careers: 1</li></ul></div>
+<h2>Tracked Roles</h2>
+<table class="table"><thead><tr><th>Company</th><th>Role</th><th>Location</th><th>Source</th><th>Posted ≤48h</th><th>Link</th></tr></thead><tbody><tr><td>Google</td><td>Software Engineer, PhD, Early Career, AI/achine Learning, 2026 Start</td><td>Sunnyvale, CA; Mountain View, CA; Seattle, WA; San Bruno, CA; New York, NY; Atlanta, GA; Kirkland, WA; Madison, WI; Raleigh, NC; Durham, NC</td><td>Google Careers</td><td><span class='badge verify'>NEEDS VERIFY</span></td><td><a href='https://www.google.com/about/careers/applications/jobs/results/122258040807137990' target='_blank'>Open</a></td></tr><tr><td>Meta</td><td>Research Scientist, Machine Learning (PhD)</td><td>Sunnyvale, CA; Seattle, WA; Menlo Park, CA; San Francisco, CA; New York, NY; Redmond, WA</td><td>Meta Careers</td><td><span class='badge verify'>NEEDS VERIFY</span></td><td><a href='https://www.metacareers.com/profile/job_details/1693450804688168' target='_blank'>Open</a></td></tr><tr><td>Stripe</td><td>PhD Machine Learning Engineer, New Grad</td><td>South San Francisco, CA; Seattle, WA; New York, NY</td><td>Stripe Careers</td><td><span class='badge verify'>NEEDS VERIFY</span></td><td><a href='https://stripe.com/jobs/listing/phd-machine-learning-engineer-new-grad/7216668' target='_blank'>Open</a></td></tr><tr><td>NVIDIA</td><td>Research Scientist, Platform Architecture and System Software - PhD New College Grad 2026</td><td>Santa Clara, CA; Seattle, WA; Redmond, WA</td><td>NVIDIA Careers</td><td><span class='badge yes'>YES</span></td><td><a href='https://jobs.nvidia.com/careers/job/893392916064' target='_blank'>Open</a></td></tr><tr><td>NVIDIA</td><td>Research Scientist, ML Systems - PhD New College Grad 2026</td><td>Santa Clara, CA; Austin, TX; Redmond, WA; Seattle, WA</td><td>NVIDIA Careers</td><td><span class='badge verify'>NEEDS VERIFY</span></td><td><a href='https://jobs.nvidia.com/careers/job/893392513131' target='_blank'>Open</a></td></tr><tr><td>NVIDIA</td><td>Research Scientist, Fundamental Generative AI - New College Grad 2026</td><td>Santa Clara, CA</td><td>NVIDIA Careers</td><td><span class='badge verify'>NEEDS VERIFY</span></td><td><a href='https://jobs.nvidia.com/careers/job/893393154096' target='_blank'>Open</a></td></tr><tr><td>NVIDIA</td><td>AI Scientist, Agentic AI for Science - PhD New College Grad 2026</td><td>Santa Clara, CA</td><td>NVIDIA Careers</td><td><span class='badge verify'>NEEDS VERIFY</span></td><td><a href='https://jobs.nvidia.com/careers/job/893393329166' target='_blank'>Open</a></td></tr></tbody></table>
+<h2>Sweep History</h2>
+<table class="table"><thead><tr><th>Timestamp (EST)</th><th>Window</th><th>Net-New</th><th>Status</th><th>Notes</th></tr></thead><tbody><tr><td>2026-03-05 18:16</td><td>Past 48h</td><td>0</td><td>Completed</td><td>No net-new roles after strict filtering + dedupe. Search APIs unavailable (Brave key missing, Ollama auth missing); fallback web_fetch used for Google Careers + LinkedIn Jobs. LinkedIn HM post search requires login.</td></tr><tr><td>2026-03-06 08:00</td><td>Past 48h</td><td>0</td><td>Completed</td><td>No net-new qualified roles found. Ran sweep across accessible Google Careers/LinkedIn public jobs and web index pages; strict filters + dedupe removed all candidates. Constraints: Brave API key missing; LinkedIn HM post visibility limited without login; search engines intermittently challenge bot traffic.</td></tr><tr><td>2026-03-06 10:00</td><td>Past 48h</td><td>0</td><td>Completed</td><td>No net-new qualified roles after strict filters + dedupe. Sources checked: Google Careers public results, LinkedIn Jobs public index, Amazon/Microsoft career endpoints. Constraints: Brave API key missing; LinkedIn HM post visibility/login limits; several company career pages are JS-heavy and expose minimal content via web fetch.</td></tr></tbody></table>
+<p class="small" style="margin-top:16px">Note: current dataset sources are company career pages. No GitHub-sourced job listings are present in these files yet.</p>
+</div></body></html>
